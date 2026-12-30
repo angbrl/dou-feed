@@ -3,17 +3,92 @@
 <channel>
   <title>DOU — Busca por entidades (SUSEP/CNSP/CRSNSP)</title>
   <link>https://www.in.gov.br/leiturajornal</link>
-  <description>Atos do Diário Oficial da União localizados pelas buscas monitoradas de entidades: "Superintendência de Seguros Privados" e Susep/CNSP/CRSNSP. Fonte: XML oficial da Imprensa Nacional.</description>
+  <description>Atos do Diário Oficial da União localizados pelas buscas monitoradas de entidades: "Superintendência de Seguros Privados" e Susep/CNSP/CRSNSP. Fonte: Imprensa Nacional (in.gov.br).</description>
   <language>pt-br</language>
-  <lastBuildDate>Tue, 29 Dec 2026 06:58:57 -0300</lastBuildDate>
-  <generator>dou_xml_multifeed.py</generator>
+  <lastBuildDate>Wed, 30 Dec 2026 09:03:54 -0300</lastBuildDate>
+  <generator>dou_rss_multifeed.py</generator>
+  <item>
+    <title>EXTRATO DE CONTRATO Nº 22/2026 - UASG 173039</title>
+    <link>https://www.in.gov.br/web/dou/-/extrato-de-contrato-n-22/2026-uasg-173039-753272203</link>
+    <guid isPermaLink="true">https://www.in.gov.br/web/dou/-/extrato-de-contrato-n-22/2026-uasg-173039-753272203</guid>
+    <pubDate>Wed, 30 Dec 2026 08:00:00 -0300</pubDate>
+    <description>[Seção 3 | Edição 245 | Pág. 126 | Extrato de Contrato] Ministério da Fazenda/Superintendência de Seguros Privados/Coordenação-Geral de Administração e Finanças — Contratante: SUPERINTENDENCIA DE SEGUROS PRIVADOS - RJ.644745/2026-38. Dispensa Nº 98/2026. Contratante: SUPERINTENDENCIA DE SEGUROS PRIVADOS - RJ. Contratado: 29.101.955/0001-17 - YO FITNESS LTDA. Objeto: Contratação de empresa especializada na prestação de serviços de shiatsu, sob dema...</description>
+    <content:encoded><![CDATA[<p><em>Seção 3 | Edição 245 | Pág. 126 | Ministério da Fazenda/Superintendência de Seguros Privados/Coordenação-Geral de Administração e Finanças</em></p><p>EXTRATO DE CONTRATO Nº 22/2026 - UASG 173039</p>
+<p>Nº Processo: 15414.644745/2026-38.</p>
+<p>Dispensa Nº 98/2026. Contratante: SUPERINTENDENCIA DE SEGUROS PRIVADOS - RJ.</p>
+<p>Contratado: 29.101.955/0001-17 - YO FITNESS LTDA. Objeto: Contratação de empresa especializada na prestação de serviços de shiatsu, sob demanda, com atendimento presencial nas unidades da susep localizadas no rio de janeiro/rj, são paulo/sp e brasília/df, nas condições estabelecidas no termo de referência.</p>
+<p>Fundamento Legal: LEI 14.133/2021 - Artigo: 75 - Inciso: II. Vigência: 28/12/2026 a 28/12/2027. Valor Total: R$ 28.000,00. Data de Assinatura: 28/12/2026.</p>
+<p>(COMPRASNET 4.0 - 29/12/2026).</p>]]></content:encoded>
+    <category domain="origem">busca por entidades</category>
+    <category>Seção 3</category>
+    <category>Extrato de Contrato</category>
+    <category>Ministério da Fazenda</category>
+    <category>Superintendência de Seguros Privados</category>
+    <category>Coordenação-Geral de Administração e Finanças</category>
+  </item>
+  <item>
+    <title>Portaria SUSEP nº 8.633, de 22 de Dezembro de 2026</title>
+    <link>https://www.in.gov.br/web/dou/-/portaria-susep-n-8.633-de-22-de-dezembro-de-2026-753369155</link>
+    <guid isPermaLink="true">https://www.in.gov.br/web/dou/-/portaria-susep-n-8.633-de-22-de-dezembro-de-2026-753369155</guid>
+    <pubDate>Wed, 30 Dec 2026 08:00:00 -0300</pubDate>
+    <description>[Seção 2 | Edição 245 | Pág. 140 | Portaria] Ministério da Fazenda/Superintendência de Seguros Privados — Portaria SUSEP nº 8.633, de 22 de Dezembro de 2026 O SUPERINTENDENTE DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOSPortaria SUSEP nº 8.633, de 22 de Dezembro de 2026 O SUPERINTENDENTE DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP, no uso das atribuições que lhe confere o artigo 48, inciso V, ...</description>
+    <content:encoded><![CDATA[<p><em>Seção 2 | Edição 245 | Pág. 140 | Ministério da Fazenda/Superintendência de Seguros Privados</em></p><p>Portaria SUSEP nº 8.633, de 22 de Dezembro de 2026</p>
+<p>O SUPERINTENDENTE DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP, no uso das atribuições que lhe confere o artigo 48, inciso V, do Regimento Interno anexo à Resolução CNSP nº 490, de 12 de março de 2026, e conforme competências contidas na Portaria MF nº 2.992, de 9 de dezembro de 2025, resolve:</p>
+<p>Art. 1º  Designar o servidor RAFAEL GUIMARÃES BISAGGIO, matrícula Siape nº 3283668, para a função de Chefe Substituto do Departamento de Administração e Tecnologia da Informação - DEATI, Código CCE 1.15, nos eventuais impedimentos do titular.</p>
+<p>Art. 2º  Esta portaria entra em vigor na data de sua publicação.</p>
+<p>ALESSANDRO SERAFIN OCTAVIANI LUIS</p>]]></content:encoded>
+    <category domain="origem">busca por entidades</category>
+    <category>Seção 2</category>
+    <category>Portaria</category>
+    <category>Ministério da Fazenda</category>
+    <category>Superintendência de Seguros Privados</category>
+  </item>
+  <item>
+    <title>PORTARIA CGAUT/SUSEP nº 327, de 29 De DEZEMBRO de 2026</title>
+    <link>https://www.in.gov.br/web/dou/-/portaria-cgaut/susep-n-327-de-29-de-dezembro-de-2026-753355388</link>
+    <guid isPermaLink="true">https://www.in.gov.br/web/dou/-/portaria-cgaut/susep-n-327-de-29-de-dezembro-de-2026-753355388</guid>
+    <pubDate>Wed, 30 Dec 2026 08:00:00 -0300</pubDate>
+    <description>[Seção 1 | Edição 245 | Pág. 46 | Portaria] Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de Autorizações — 327, de 29 De DEZEMBRO de 2026 O COORDENADOR-GERAL SUBSTITUTO DA COORDENAÇÃO-GERAL DE AUTORIZAÇÕES DA SUPERINTENDÊNCIA ... DE SEGUROS PRIVADOS, no uso da competência delegada pelo Superintendente da Susep, por meio da Portaria competência delegada pelo Superintendente da Susep, por meio ...</description>
+    <content:encoded><![CDATA[<p><em>Seção 1 | Edição 245 | Pág. 46 | Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de Autorizações</em></p><p>PORTARIA CGAUT/SUSEP nº 327, de 29 De DEZEMBRO de 2026</p>
+<p>O COORDENADOR-GERAL SUBSTITUTO DA COORDENAÇÃO-GERAL DE AUTORIZAÇÕES DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS, no uso da competência delegada pelo Superintendente da Susep, por meio da Portaria nº 8.186, de 21 de julho de 2023, tendo em vista o disposto no inciso I do artigo 36 do Decreto-Lei nº 73, de 21 de novembro de 1966, combinado com o artigo 5º da Lei Complementar nº 126, de 15 de janeiro de 2007, com base no inciso V do artigo 5º da Resolução CNSP nº 422, de 11 de novembro de 2021, e o que consta dos processos Susep nº 15414.618904/2026-49 e 15414.623107/2026-83, resolve:</p>
+<p>Art.1º Fica homologada a eleição de administradores e de membros do comitê de auditoria de JUNTO RESSEGUROS S.A., CNPJ nº 09.594.758/0001-70, com sede na cidade de Curitiba - PR, conforme deliberado nas assembleias gerais ordinária e extraordinária realizadas cumulativamente em 31 de março de 2026.</p>
+<p>Art. 2º Esta Portaria entra em vigor na data de sua publicação.</p>
+<p>MAURO WIZENBERG</p>]]></content:encoded>
+    <category domain="origem">busca por entidades</category>
+    <category>Seção 1</category>
+    <category>Portaria</category>
+    <category>Ministério da Fazenda</category>
+    <category>Superintendência de Seguros Privados</category>
+    <category>Diretoria de Organização de Mercado e Regulação de Conduta</category>
+    <category>Coordenação-Geral de Autorizações</category>
+  </item>
+  <item>
+    <title>PORTARIA CGAUT/SUSEP nº 328, de 29 De DEZEMBRO de 2026</title>
+    <link>https://www.in.gov.br/web/dou/-/portaria-cgaut/susep-n-328-de-29-de-dezembro-de-2026-753310132</link>
+    <guid isPermaLink="true">https://www.in.gov.br/web/dou/-/portaria-cgaut/susep-n-328-de-29-de-dezembro-de-2026-753310132</guid>
+    <pubDate>Wed, 30 Dec 2026 08:00:00 -0300</pubDate>
+    <description>[Seção 1 | Edição 245 | Pág. 46 | Portaria] Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de Autorizações — 328, de 29 De DEZEMBRO de 2026 O COORDENADOR-GERAL SUBSTITUTO DA COORDENAÇÃO-GERAL DE AUTORIZAÇÕES DA SUPERINTENDÊNCIA ... DE SEGUROS PRIVADOS - CGAUT, no uso da competência delegada pelo Superintendente da Susep, por meioPORTARIA CGAUT/SUSEP nº 328, de 29 De DEZEMBRO de 2026 O COORDENAD...</description>
+    <content:encoded><![CDATA[<p><em>Seção 1 | Edição 245 | Pág. 46 | Ministério da Fazenda/Superintendência de Seguros Privados/Diretoria de Organização de Mercado e Regulação de Conduta/Coordenação-Geral de Autorizações</em></p><p>PORTARIA CGAUT/SUSEP nº 328, de 29 De DEZEMBRO de 2026</p>
+<p>O COORDENADOR-GERAL SUBSTITUTO DA COORDENAÇÃO-GERAL DE AUTORIZAÇÕES DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - CGAUT, no uso da competência delegada pelo Superintendente da Susep, por meio da Portaria nº 8.186, de 21 de julho de 2023, tendo em vista o disposto no inciso I do artigo 36 do Decreto-Lei nº 73, de 21 de novembro de 1966, com base no inciso V do artigo 5º da Resolução CNSP nº 422, de 11 de novembro de 2021, e o que consta do processo Susep nº 15414.665262/2026-77, resolve:</p>
+<p>Art.1º Ficam homologadas a destituição e a eleição de membros do comitê de auditoria de TOKIO MARINE SEGURADORA S.A., CNPJ nº 33.164.021/0001-00, com sede na cidade de São Paulo - SP, conforme deliberado na reunião do conselho de administração realizada em 8 de outubro de 2026.</p>
+<p>Art. 2º Esta Portaria entra em vigor na data de sua publicação.</p>
+<p>MAURO WIZENBERG</p>]]></content:encoded>
+    <category domain="origem">busca por entidades</category>
+    <category>Seção 1</category>
+    <category>Portaria</category>
+    <category>Ministério da Fazenda</category>
+    <category>Superintendência de Seguros Privados</category>
+    <category>Diretoria de Organização de Mercado e Regulação de Conduta</category>
+    <category>Coordenação-Geral de Autorizações</category>
+  </item>
   <item>
     <title>EXTRATO DE CONTRATO Nº 179/26</title>
-    <link>http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&amp;jornal=530&amp;pagina=200#materia-24791530</link>
-    <guid isPermaLink="false">dou-xml:24791530</guid>
+    <link>https://www.in.gov.br/web/dou/-/extrato-de-contrato-n-179/26-752964215</link>
+    <guid isPermaLink="true">https://www.in.gov.br/web/dou/-/extrato-de-contrato-n-179/26-752964215</guid>
     <pubDate>Tue, 29 Dec 2026 08:00:00 -0300</pubDate>
-    <description>[Seção 3 | Edição 244 | Pág. 200 | Extrato de Contrato] Prefeituras/Estado de Rondônia/Prefeitura Municipal de Campo Novo de Rondônia — Objeto: Contratação sociedade seguradora autorizada pela SUSEP, seguro veicular, 60 bens SEMUSA, 23 veículos e 37 motocicletas. PE 021/26. Proc. 1622/26/SEMUSA. Vencedor: 33.065.699/0001-27/R$43.900,00. Vigência 12 meses. CNRO, 11/12/2026. EDIMARA DA SILVA. Secretária.</description>
-    <content:encoded><![CDATA[<p><em>Seção 3 | Edição 244 | Pág. 200 | Prefeituras/Estado de Rondônia/Prefeitura Municipal de Campo Novo de Rondônia</em></p><p class="identifica">EXTRATO DE CONTRATO Nº 179/26</p><p>Objeto: Contratação sociedade seguradora autorizada pela SUSEP, seguro veicular, 60 bens SEMUSA, 23 veículos e 37 motocicletas. PE 021/26. Proc. 1622/26/SEMUSA. Vencedor: 33.065.699/0001-27/R$43.900,00. Vigência 12 meses. CNRO, 11/12/2026. EDIMARA DA SILVA. Secretária.</p>]]></content:encoded>
+    <description>[Seção 3 | Edição 244 | Pág. 200 | Extrato de Contrato] Prefeituras/Estado de Rondônia/Prefeitura Municipal de Campo Novo de Rondônia — EXTRATO DE CONTRATO Nº 179/26 Objeto: Contratação sociedade seguradora autorizada pela SUSEP, seguro: Contratação sociedade seguradora autorizada pela SUSEP, seguro veicular, 60 bens SEMUSA, 23 veículos e 37 motocicletas. PE 021/26. Proc. 1622/26/SEMUSA. Vencedor: 33.065.699/0001-27/R$43.900,00. Vigência 12 meses. CNRO, 11/12/2026. EDIMARA DA SILVA. Secretária.</description>
+    <content:encoded><![CDATA[<p><em>Seção 3 | Edição 244 | Pág. 200 | Prefeituras/Estado de Rondônia/Prefeitura Municipal de Campo Novo de Rondônia</em></p><p>EXTRATO DE CONTRATO Nº 179/26</p>
+<p>Objeto: Contratação sociedade seguradora autorizada pela SUSEP, seguro veicular, 60 bens SEMUSA, 23 veículos e 37 motocicletas. PE 021/26. Proc. 1622/26/SEMUSA. Vencedor: 33.065.699/0001-27/R$43.900,00. Vigência 12 meses. CNRO, 11/12/2026. EDIMARA DA SILVA. Secretária.</p>]]></content:encoded>
     <category domain="origem">busca por entidades</category>
     <category>Seção 3</category>
     <category>Extrato de Contrato</category>
@@ -23,11 +98,55 @@
   </item>
   <item>
     <title>Portaria SUSEP nº 8.634, de 23 de Dezembro de 2026</title>
-    <link>http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&amp;jornal=529&amp;pagina=45#materia-24808529</link>
-    <guid isPermaLink="false">dou-xml:24808529</guid>
+    <link>https://www.in.gov.br/web/dou/-/portaria-susep-n-8.634-de-23-de-dezembro-de-2026-753014997</link>
+    <guid isPermaLink="true">https://www.in.gov.br/web/dou/-/portaria-susep-n-8.634-de-23-de-dezembro-de-2026-753014997</guid>
     <pubDate>Tue, 29 Dec 2026 08:00:00 -0300</pubDate>
-    <description>[Seção 2 | Edição 244 | Pág. 45 | Portaria] Ministério da Fazenda/Superintendência de Seguros Privados — O SUPERINTENDENTE DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP, no uso das atribuições que lhe confere o artigo 48, inciso V, do Regimento Interno anexo à Resolução CNSP nº 490, de 12 de março de 2026, com base nos arts. 9º, inciso I, e 10 da Lei nº 8.112, de 11 de dezembro de 1990, considerando o resultado final do Concurso Público homologado pelo Edital nº 10 - SUSEP, de 30 de setembro de 2025, e demais...</description>
-    <content:encoded><![CDATA[<p><em>Seção 2 | Edição 244 | Pág. 45 | Ministério da Fazenda/Superintendência de Seguros Privados</em></p><p class="identifica">Portaria SUSEP nº 8.634, de 23 de Dezembro de 2026</p><p>O SUPERINTENDENTE DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP, no uso das atribuições que lhe confere o artigo 48, inciso V, do Regimento Interno anexo à Resolução CNSP nº 490, de 12 de março de 2026, com base nos arts. 9º, inciso I, e 10 da Lei nº 8.112, de 11 de dezembro de 1990, considerando o resultado final do Concurso Público homologado pelo Edital nº 10 - SUSEP, de 30 de setembro de 2025, e demais informações constantes do Processo SEI nº 15414.660190/2025-91, resolve:</p><p>Art. 1º TORNAR SEM EFEITO a nomeação de candidata habilitada em concurso público realizado por esta Autarquia, para ocupar o cargo de Analista Técnico, de nível superior, previsto no Plano de Carreiras e Cargos de que trata a Lei nº 11.890, de 24 de dezembro de 2008, publicada por meio da Portaria Susep nº 8.623 no DOU de 15 de dezembro de 2026, em razão de desistência de nomeação e pedido de reclassificação para a última posição da lista de candidatos classificados, conforme previsão no art. 22 da Instrução Normativa ME nº 2, de 22 de agosto de 2019:</p><p>Área: Direito, Políticas Públicas e Desenho Institucional</p><p /><p></p><table><tr><td rowspan="1" colspan="1"><p>Nome</p><p></p></td><td rowspan="1" colspan="1"><p>Tipo</p><p></p></td><td rowspan="1" colspan="1"><p>CPF</p><p></p></td><td rowspan="1" colspan="1"><p>Código Vaga</p><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>NATALIA YOKO IHA</p><p></p></td><td rowspan="1" colspan="1"><p>AC</p><p></p></td><td rowspan="1" colspan="1"><p>***.887.508-**</p><p></p></td><td rowspan="1" colspan="1"><p>0909204</p><p></p></td></tr></table><p>Art. 2º NOMEAR, em caráter efetivo, candidato habilitado em concurso público realizado por esta Autarquia, para ocupar o cargo de Analista Técnico, de nível superior, previsto no Plano de Carreiras e Cargos de que trata a Lei nº 11.890, de 24 de dezembro de 2008:</p><p>Área: Direito, Políticas Públicas e Desenho Institucional</p><p /><p></p><table><tr><td rowspan="1" colspan="1"><p>Nome</p><p></p></td><td rowspan="1" colspan="1"><p>Tipo</p><p></p></td><td rowspan="1" colspan="1"><p>CPF</p><p></p></td><td rowspan="1" colspan="1"><p>Código Vaga</p><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>JOÃO FREDSON DA SILVA</p><p></p></td><td rowspan="1" colspan="1"><p>PCD</p><p></p></td><td rowspan="1" colspan="1"><p>***.639.283-**</p><p></p></td><td rowspan="1" colspan="1"><p>0909204</p><p></p></td></tr></table><p>Art. 3º O candidato nomeado deverá tomar posse no prazo máximo de trinta dias a partir da data de publicação desta Portaria e, ainda, entrar em exercício no prazo máximo de quinze dias após a data da posse, conforme arts. 13 e 15 da Lei nº 8.112, de 11 de dezembro de 1990.</p><p>Art. 4º Esta portaria entra em vigor na data de sua publicação.</p><p class="assina">ALESSANDRO SERAFIN OCTAVIANI LUIS</p>]]></content:encoded>
+    <description>[Seção 2 | Edição 244 | Pág. 45 | Portaria] Ministério da Fazenda/Superintendência de Seguros Privados — Portaria SUSEP nº 8.634, de 23 de Dezembro de 2026 O SUPERINTENDENTE DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOSPortaria SUSEP nº 8.634, de 23 de Dezembro de 2026 O SUPERINTENDENTE DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP, no uso das atribuições que lhe confere o artigo 48, inciso V, ...</description>
+    <content:encoded><![CDATA[<p><em>Seção 2 | Edição 244 | Pág. 45 | Ministério da Fazenda/Superintendência de Seguros Privados</em></p><p>Portaria SUSEP nº 8.634, de 23 de Dezembro de 2026</p>
+<p>O SUPERINTENDENTE DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP, no uso das atribuições que lhe confere o artigo 48, inciso V, do Regimento Interno anexo à Resolução CNSP nº 490, de 12 de março de 2026, com base nos arts. 9º, inciso I, e 10 da Lei nº 8.112, de 11 de dezembro de 1990, considerando o resultado final do Concurso Público homologado pelo Edital nº 10 - SUSEP, de 30 de setembro de 2025, e demais informações constantes do Processo SEI nº 15414.660190/2025-91, resolve:</p>
+<p>Art. 1º TORNAR SEM EFEITO a nomeação de candidata habilitada em concurso público realizado por esta Autarquia, para ocupar o cargo de Analista Técnico, de nível superior, previsto no Plano de Carreiras e Cargos de que trata a Lei nº 11.890, de 24 de dezembro de 2008, publicada por meio da Portaria Susep nº 8.623 no DOU de 15 de dezembro de 2026, em razão de desistência de nomeação e pedido de reclassificação para a última posição da lista de candidatos classificados, conforme previsão no art. 22 da Instrução Normativa ME nº 2, de 22 de agosto de 2019:</p>
+<p>Área: Direito, Políticas Públicas e Desenho Institucional</p>
+<p></p>
+<p></p>
+<table>
+<tbody>
+<tr>
+<td><p>Nome</p><p></p></td>
+<td><p>Tipo</p><p></p></td>
+<td><p>CPF</p><p></p></td>
+<td><p>Código Vaga</p><p></p></td>
+</tr>
+<tr>
+<td><p>NATALIA YOKO IHA</p><p></p></td>
+<td><p>AC</p><p></p></td>
+<td><p>***.887.508-**</p><p></p></td>
+<td><p>0909204</p><p></p></td>
+</tr>
+</tbody>
+</table>
+<p>Art. 2º NOMEAR, em caráter efetivo, candidato habilitado em concurso público realizado por esta Autarquia, para ocupar o cargo de Analista Técnico, de nível superior, previsto no Plano de Carreiras e Cargos de que trata a Lei nº 11.890, de 24 de dezembro de 2008:</p>
+<p>Área: Direito, Políticas Públicas e Desenho Institucional</p>
+<p></p>
+<p></p>
+<table>
+<tbody>
+<tr>
+<td><p>Nome</p><p></p></td>
+<td><p>Tipo</p><p></p></td>
+<td><p>CPF</p><p></p></td>
+<td><p>Código Vaga</p><p></p></td>
+</tr>
+<tr>
+<td><p>JOÃO FREDSON DA SILVA</p><p></p></td>
+<td><p>PCD</p><p></p></td>
+<td><p>***.639.283-**</p><p></p></td>
+<td><p>0909204</p><p></p></td>
+</tr>
+</tbody>
+</table>
+<p>Art. 3º O candidato nomeado deverá tomar posse no prazo máximo de trinta dias a partir da data de publicação desta Portaria e, ainda, entrar em exercício no prazo máximo de quinze dias após a data da posse, conforme arts. 13 e 15 da Lei nº 8.112, de 11 de dezembro de 1990.</p>
+<p>Art. 4º Esta portaria entra em vigor na data de sua publicação.</p>
+<p>ALESSANDRO SERAFIN OCTAVIANI LUIS</p>]]></content:encoded>
     <category domain="origem">busca por entidades</category>
     <category>Seção 2</category>
     <category>Portaria</category>
